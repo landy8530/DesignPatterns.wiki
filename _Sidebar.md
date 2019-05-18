@@ -1,7 +1,8 @@
 [写在前面](https://github.com/landy8530/DesignPatterns/wiki)
 * [主要内容](https://github.com/landy8530/DesignPatterns/wiki)
 * [分享说明](https://github.com/landy8530/DesignPatterns/wiki)
-[设计模式简介]()
+
+设计模式简介
 * 1. 单例模式
 * * 1.1 线程安全
 * * 1.2 单例的实现
@@ -11,6 +12,7 @@
 * * 2.3 优点
 * * 2.4 纯与不纯
 * * 2.5 demo
+
 3. 策略模式
 3.1 概念
 3.2 使用场景
