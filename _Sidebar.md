@@ -1,4 +1,4 @@
-# 写在前面
+# [写在前面](https://github.com/landy8530/DesignPatterns/wiki)
 ## 主要内容
 ## 分享说明
 # 设计模式简介
