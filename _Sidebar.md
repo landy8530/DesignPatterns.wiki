@@ -4,8 +4,8 @@
 
 设计模式简介
 * 1 单例模式
-  * 1.1 线程安全
-  * 1.2 单例的实现
+  * 1.1 [线程安全](https://github.com/landy8530/DesignPatterns/wiki/1.-%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F)
+  * 1.2 [单例的实现](https://github.com/landy8530/DesignPatterns/wiki/1.-%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F)
 * 2 责任链模式
   * 2.1 概念
   * 2.2 模式结构
