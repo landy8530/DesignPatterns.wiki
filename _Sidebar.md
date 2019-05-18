@@ -7,7 +7,7 @@
   * 1.1 [线程安全](https://github.com/landy8530/DesignPatterns/wiki/1.-%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F)
   * 1.2 [单例的实现](https://github.com/landy8530/DesignPatterns/wiki/1.-%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F)
 * 2 责任链模式
-  * 2.1 概念
+  * 2.1 [概念](https://github.com/landy8530/DesignPatterns/wiki/2.-%E8%B4%A3%E4%BB%BB%E9%93%BE%E6%A8%A1%E5%BC%8F-%E6%A6%82%E5%BF%B5)
   * 2.2 模式结构
   * 2.3 优点
   * 2.4 纯与不纯
